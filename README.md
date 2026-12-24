@@ -67,9 +67,14 @@ Veja a comparação real das figurinhas geradas pelo processamento padrão do pl
       <td align="left"><strong>Frame rate original completo e fluido</strong></td>
     </tr>
     <tr>
+      <td align="left"><strong>Uso Diário</strong></td>
+      <td align="left">2 figurinhas/dia (cota em 2 turnos)</td>
+      <td align="left"><strong>Sem cota diária nem fila (até 300/mês)</strong></td>
+    </tr>
+    <tr>
       <td align="left"><strong>Marca d'água</strong></td>
       <td align="left">Figurinhas com assinatura</td>
-      <td align="left"><strong>Stickers 100% limpos e profissionais</strong></td>
+      <td align="left"><strong>Sem assinatura ou assinatura personalizada (/assinatura)</strong></td>
     </tr>
     <tr>
       <td align="left"><strong>Fila de Processamento</strong></td>
